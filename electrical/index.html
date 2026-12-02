@@ -394,8 +394,8 @@
 
 <script>
 // AI Visibility lead form → delivered to Amy's inbox via FormSubmit (no backend; works on GitHub Pages).
-// Uses the same activated endpoint as the diagnostic tool.
-const VIS_ENDPOINT = "https://formsubmit.co/ajax/07ca9bef515db2a4a2b9e2adeb6228e9";
+// Activate once: the first submission triggers a FormSubmit confirmation email to amy@persuasionfirstai.com; click it, then all submissions deliver.
+const VIS_ENDPOINT = "https://formsubmit.co/ajax/amy@persuasionfirstai.com";
 document.getElementById('v_submit').addEventListener('click', async function(){
   const name = document.getElementById('v_name').value.trim();
   const business = document.getElementById('v_business').value.trim();
@@ -404,18 +404,31 @@ document.getElementById('v_submit').addEventListener('click', async function(){
   const emailEl = document.getElementById('v_email');
   if(!email){ emailEl.focus(); emailEl.style.borderColor = 'var(--amber)'; return; }
   const btn = this;
+  const label = btn.textContent;
   btn.disabled = true; btn.textContent = 'Sending…';
+  const ctrl = new AbortController();
+  const to = setTimeout(function(){ ctrl.abort(); }, 12000);
+  let ok = false;
   try{
-    await fetch(VIS_ENDPOINT, {
+    const res = await fetch(VIS_ENDPOINT, {
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({
         _subject:"Electrical audit request",
         _captcha:"false",
         name, business, city, email
-      })
+      }),
+      signal: ctrl.signal
     });
-  }catch(e){ /* don't trap the user on a network hiccup */ }
+    ok = res.ok;
+  }catch(e){ ok = false; }
+  clearTimeout(to);
+  if(!ok){
+    btn.disabled = false; btn.textContent = label;
+    var m = 'mailto:amy@persuasionfirstai.com?subject=' + encodeURIComponent('Free visibility audit request') + '&body=' + encodeURIComponent('Name: '+name+'\nBusiness: '+business+'\nCity: '+city+'\nEmail: '+email);
+    document.getElementById('fd-card').insertAdjacentHTML('beforeend', '<p class="fd-note" style="margin-top:12px;color:#E3C46E">That didn\'t send. Please <a href="'+m+'" style="color:#E3C46E;text-decoration:underline">email it to me directly</a> and I\'ll run your audit.</p>');
+    return;
+  }
   document.getElementById('fd-card').innerHTML =
     '<h3>Got it' + (name ? ', ' + name.split(' ')[0] : '') + '.</h3>' +
     '<p class="fd-thanks" style="margin-top:12px">We\'ll run ' +

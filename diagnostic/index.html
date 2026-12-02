@@ -129,7 +129,7 @@
 // First submission triggers a one-time activation email from FormSubmit — click it once.
 // Privacy: after activating, FormSubmit gives you a random string you can use in place of
 // your raw email, so your address isn't exposed in this public repo.
-const LEAD_ENDPOINT = "https://formsubmit.co/ajax/07ca9bef515db2a4a2b9e2adeb6228e9";
+const LEAD_ENDPOINT = "https://formsubmit.co/ajax/amy@persuasionfirstai.com";
 // ================================================
 
 const DIMS = {
@@ -294,7 +294,8 @@ async function submitLead(r){
 
   // Delivers the lead to your inbox via FormSubmit (see LEAD_ENDPOINT at top).
   try{
-    await fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(lead)});
+    const _c=new AbortController(); const _t=setTimeout(function(){_c.abort();},12000);
+    try{ await fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(lead),signal:_c.signal}); }finally{ clearTimeout(_t); }
   }catch(e){ /* don't trap the user if the network hiccups */ }
 
   card.innerHTML = `
