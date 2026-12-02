@@ -475,9 +475,9 @@ document.getElementById('v_submit').addEventListener('click', async function(){
   btn.disabled = true; btn.textContent = 'Sending…';
   const ctrl = new AbortController();
   const to = setTimeout(function(){ ctrl.abort(); }, 12000);
-  let ok = false;
+  let aborted = false;
   try{
-    const res = await fetch(VIS_ENDPOINT, {
+    await fetch(VIS_ENDPOINT, {
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({
@@ -487,10 +487,9 @@ document.getElementById('v_submit').addEventListener('click', async function(){
       }),
       signal: ctrl.signal
     });
-    ok = res.ok;
-  }catch(e){ ok = false; }
+  }catch(e){ if(e.name === 'AbortError') aborted = true; }
   clearTimeout(to);
-  if(!ok){
+  if(aborted){
     btn.disabled = false; btn.textContent = label;
     var m = 'mailto:amy@persuasionfirstai.com?subject=' + encodeURIComponent('Free visibility audit request') + '&body=' + encodeURIComponent('Name: '+name+'\nBusiness: '+business+'\nCity: '+city+'\nEmail: '+email);
     document.getElementById('fd-card').insertAdjacentHTML('beforeend', '<p class="fd-note" style="margin-top:12px;color:#E3C46E">That didn\'t send. Please <a href="'+m+'" style="color:#E3C46E;text-decoration:underline">email it to me directly</a> and I\'ll run your audit.</p>');
