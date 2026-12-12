@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Audit | Persuasion First AI</title>
+<meta name="description" content="A free message and conversion audit for small business owners. Screenshots of what a buyer sees, the belief that stops them, and your first fix, in your inbox within 48 hours.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F7F1E7;--ink:#211C19;--oxblood:#7D2435;--oxblood-deep:#651C2B;--blush:#EAD8D7;--tan:#D8C8B8;--muted:#6A6058;--serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em}
+  p{max-width:62ch}
+  .eyebrow{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oxblood)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--oxblood);color:var(--paper);text-decoration:none;font-weight:700;font-size:16px;padding:14px 24px;border:0;border-radius:2px;cursor:pointer;transition:background .15s ease}
+  .btn:hover{background:var(--oxblood-deep)}
+  .btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
+  .masthead{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--tan)}
+  .masthead .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 32px}
+  .wordmark{font-family:var(--serif);font-weight:600;font-size:23px;color:var(--ink);text-decoration:none}
+  .masthead .btn{padding:11px 18px;font-size:15px}
+  .hero{padding:64px 0 24px}
+  .hero h1{font-size:clamp(34px,5vw,58px);margin-top:14px;max-width:18ch}
+  .hero .sub{font-size:20px;margin-top:22px;max-width:52ch}
+  .section{padding:56px 0;border-top:1px solid var(--tan)}
+  figure{margin:0}
+  .audit-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:start;margin-top:8px}
+  .annot{background:var(--blush);padding:24px}
+  .shot{position:relative;max-width:360px;margin:0 auto}
+  .shot img{display:block;width:100%;height:auto;border:1px solid var(--tan)}
+  .shot .circle{position:absolute;left:3%;top:21%;width:94%;height:9.5%;border:2.5px solid var(--oxblood);border-radius:50%}
+  .notes{margin-top:22px;display:grid;gap:16px}
+  .note{font-family:var(--serif);font-style:italic;color:var(--oxblood);font-size:16px;line-height:1.4;padding-left:16px;border-left:2px solid var(--oxblood)}
+  .note b{font-style:normal;font-weight:600}
+  .form-card label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+  .form-card .fd{margin-top:14px}
+  .form-card input{width:100%;font-size:17px;padding:12px 13px;border:1px solid var(--tan);background:#fff;color:var(--ink);border-radius:2px;font-family:var(--sans)}
+  .form-card input:focus{outline:none;border-color:var(--oxblood)}
+  .form-card .btn{width:100%;margin-top:18px;padding:16px}
+  .form-note{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
+  blockquote{margin:0;max-width:62ch}
+  .pull{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.4vw,34px);line-height:1.12;border-left:3px solid var(--oxblood);padding-left:22px}
+  blockquote .q{font-size:18px;margin-top:18px}
+  blockquote .attr{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--oxblood);font-weight:700;margin-top:14px}
+  footer.foot{background:var(--ink);color:var(--paper)}
+  footer.foot .wrap{padding:28px 32px;font-size:15px;text-align:center}
+  footer.foot a{color:var(--paper)}
+  .sticky{display:none}
+  @media(min-width:860px){
+    .top-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+    .audit-grid{grid-template-columns:1fr 1fr;gap:56px}
+  }
+  @media(max-width:859px){
+    body{padding-bottom:76px}
+    .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--paper);border-top:1px solid var(--tan);padding:10px 14px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="../">Persuasion First AI</a>
+    <a class="btn" href="#form">Get My Free Audit</a>
+  </div>
+</header>
+
+<!-- 1. 48-hour promise + marked-up audit -->
+<section class="hero">
+  <div class="wrap top-grid">
+    <div>
+      <img src="../img/pfai-seal.svg" alt="Persuasion First AI seal" style="width:112px;height:auto;transform:rotate(-6deg);margin-bottom:20px">
+      <span class="eyebrow">Free message and conversion audit</span>
+      <h1>See your business the way your buyers see it, in 48 hours.</h1>
+      <p class="sub">I look at your business the way a buyer does: your website on a phone, how you show up on Google and in AI search, and your recent ads and posts. You get screenshots of what a buyer sees, the belief that stops them from buying, and the first thing to fix.</p>
+      <p class="sub" style="font-weight:700;margin-top:14px">No call required. No pitch in your inbox.</p>
+    </div>
+    <div class="annot">
+      <div class="shot">
+        <img src="../img/audit-oldsite.png" alt="A real phone screenshot of the Persuasion First AI homepage, first screen">
+        <span class="circle" aria-hidden="true"></span>
+      </div>
+      <div class="notes">
+        <p class="note"><b>What the buyer sees:</b> "For home service companies and private practices," in capitals, above the headline.</p>
+        <p class="note"><b>Where they hesitate:</b> an owner who runs a law firm, a gym or a coaching business reads that line, decides the page isn't for them, and leaves before the headline gets a chance.</p>
+        <p class="note"><b>What I'd change first:</b> "Sales and marketing conversion consulting for small businesses," so every owner keeps reading.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. One client story -->
+<section class="section">
+  <div class="wrap">
+    <blockquote>
+      <p class="pull">"Then we met Amy."</p>
+      <p class="q">"After hiring and firing four agencies, we were about done even trying. Then we met Amy. Her proprietary Belief Hook Method was the key we needed to stand out in a crowded industry. She took the time to get to know us, our business, our vision and who our clients were. Working with her was effortless and actually enjoyable!"</p>
+      <p class="attr">David E. · Multi-office dental practice</p>
+    </blockquote>
+  </div>
+</section>
+
+<!-- 3. Form -->
+<section class="section" id="form">
+  <div class="wrap">
+    <div style="max-width:520px">
+      <span class="eyebrow">Free message and conversion audit</span>
+      <h2 style="font-size:clamp(26px,3.4vw,34px);margin-top:12px">Request your audit</h2>
+      <div class="form-card" id="fd-card">
+        <div class="fd"><label for="v_name">Name</label><input id="v_name" autocomplete="name"></div>
+        <div class="fd"><label for="v_business">Business</label><input id="v_business"></div>
+        <div class="fd"><label for="v_city">City</label><input id="v_city" autocomplete="address-level2"></div>
+        <div class="fd"><label for="v_email">Email</label><input id="v_email" type="email" autocomplete="email"></div>
+        <div class="fd"><label for="v_phone">Phone</label><input id="v_phone" type="tel" autocomplete="tel"></div>
+        <button class="btn" id="v_submit" type="button">Get My Free Audit</button>
+        <p class="form-note">Delivered to your inbox within 48 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap" style="display:flex;flex-direction:column;align-items:center;gap:16px">
+    <img src="../img/pfai-seal.svg" alt="Persuasion First AI seal" style="width:88px;height:auto">
+    <div>Persuasion First AI · Atlanta, GA · <a href="mailto:amy@persuasionfirstai.com">amy@persuasionfirstai.com</a></div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn" href="#form">Get My Free Audit</a>
+  <a class="btn ghost" href="mailto:amy@persuasionfirstai.com">Email Amy</a>
+</div>
+
+<script>
+var VIS_ENDPOINT = "https://formsubmit.co/ajax/amy@persuasionfirstai.com";
+document.getElementById('v_submit').addEventListener('click', async function(){
+  var name=document.getElementById('v_name').value.trim();
+  var business=document.getElementById('v_business').value.trim();
+  var city=document.getElementById('v_city').value.trim();
+  var email=document.getElementById('v_email').value.trim();
+  var phone=document.getElementById('v_phone').value.trim();
+  var emailEl=document.getElementById('v_email');
+  if(!email){ emailEl.focus(); emailEl.style.borderColor='var(--oxblood)'; return; }
+  var btn=this; var label=btn.textContent;
+  btn.disabled=true; btn.textContent='Sending…';
+  if(navigator.onLine===false){
+    btn.disabled=false; btn.textContent=label;
+    var mo='mailto:amy@persuasionfirstai.com?subject='+encodeURIComponent('Free audit request')+'&body='+encodeURIComponent('Name: '+name+'\nBusiness: '+business+'\nCity: '+city+'\nEmail: '+email+'\nPhone: '+phone);
+    document.getElementById('fd-card').insertAdjacentHTML('beforeend','<p class="form-note" style="color:var(--oxblood)">You appear to be offline. Please <a href="'+mo+'" style="color:var(--oxblood);text-decoration:underline">email it to me directly</a>.</p>');
+    return;
+  }
+  try{
+    fetch(VIS_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:"New free audit request (audit landing page)", _captcha:"false", name, business, city, email, phone})}).catch(function(){});
+  }catch(e){}
+  await new Promise(function(r){ setTimeout(r,700); });
+  document.getElementById('fd-card').innerHTML='<h2>Got it'+(name?', '+name.split(' ')[0]:'')+'.</h2><p style="margin-top:12px">I\'ll look at '+(business?'<b>'+business.replace(/</g,'&lt;')+'</b>':'your business')+' the way a buyer does and send your screenshots, the belief that stops them, and the first fix to <b>'+email.replace(/</g,'&lt;')+'</b> within 48 hours.</p>';
+});
+</script>
+
+</body>
+</html>
