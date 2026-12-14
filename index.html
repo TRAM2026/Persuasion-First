@@ -194,6 +194,14 @@
   .notes{margin-top:22px;display:grid;gap:16px}
   .note{font-family:var(--serif);font-style:italic;color:var(--oxblood);font-size:16px;line-height:1.4;padding-left:16px;border-left:2px solid var(--oxblood)}
   .note b{font-style:normal;font-weight:600}
+  .audit-sample{margin:0}
+  .audit-sample img{display:block;width:100%;height:auto}
+  .audit-sample .ph.audit-main-ar{aspect-ratio:2400/1800}
+  .audit-sample .ph.audit-mob-ar{aspect-ratio:1632/2112;display:none;max-width:360px;margin:0 auto}
+  @media(max-width:640px){
+    .audit-sample .ph.audit-main-ar{display:none}
+    .audit-sample .ph.audit-mob-ar{display:flex}
+  }
   .form-card{background:var(--paper)}
   .form-card h2{font-size:clamp(26px,3.4vw,34px)}
   .form-card .fd{margin-top:16px}
@@ -263,6 +271,7 @@
       <a class="link" href="#why">Why it happens</a>
       <a class="link" href="#method">The method</a>
       <a class="link" href="#pricing">Pricing</a>
+      <a class="link" href="blog/">Articles</a>
       <a class="link" href="#about">About Amy</a>
       <a class="link" href="#faq">FAQ</a>
       <!-- Future industry pages (not built yet): /dental-medical, /home-services -->
@@ -538,14 +547,18 @@
       <h3>Everything costing you customers, found and priced in 7 days.</h3>
       <p class="price">You walk away with the full picture and a plan, whether you hire me or not.</p>
       <ol>
-        <li><b>01 · Buyer belief map.</b> What your buyers believe before they buy, pulled from your reviews, your competitors' reviews and the searches people type, in their own words.</li>
-        <li><b>02 · Website teardown.</b> What a buyer sees on their phone in the first five seconds, plus a rewritten headline and call to action you can use right away.</li>
-        <li><b>03 · Competitor message breakdown.</b> Your top 3 competitors side by side, and every place your message sounds like theirs.</li>
-        <li><b>04 · Channel check.</b> Your website, Google and AI search, Instagram, Facebook and Meta ads, YouTube, TikTok, Substack and Medium, checked for one question: does each one tell the same story?</li>
-        <li><b>05 · Inquiry test.</b> We contact you the way a real buyer would, by phone, form and message, after hours included. You see how long the buyer waited and what they heard back.</li>
-        <li><b>06 · Your opportunity number.</b> What fixing each leak is worth, figured with your own customer value, inquiry volume and close rate.</li>
-        <li><b>07 · 90-day message and channel roadmap.</b> Every fix, ranked by how much money it brings back, with what your team can run and what my team would run.</li>
-        <li><b>08 · 45-minute walkthrough.</b> We go through every finding together and answer every question.</li>
+        <li><b>01 · Website review.</b> Homepage and main service pages on a phone and a desktop, with a rewritten headline and call to action.</li>
+        <li><b>02 · Google search.</b> 20 real buyer searches in Google and the Map Pack: where you rank and who ranks above you.</li>
+        <li><b>03 · AI search.</b> The same 20 searches in ChatGPT, Perplexity and Gemini: who gets named, and what they say about you.</li>
+        <li><b>04 · Listings.</b> Google, Bing, Yelp, Facebook and the sites AI reads, checked for wrong numbers, old hours and gaps.</li>
+        <li><b>05 · Reviews.</b> Rating, count, how recent and owner replies, plus what buyers praise and complain about.</li>
+        <li><b>06 · Competitor analysis.</b> Your top 3, side by side: their ads, their reviews and their messaging, and the one thing only you can claim.</li>
+        <li><b>07 · Buyer belief map.</b> What your buyers believe before they buy, in their own words.</li>
+        <li><b>08 · Channel check.</b> Website, Instagram, Facebook and Meta ads, YouTube, TikTok, Substack and Medium: does each tell the same story?</li>
+        <li><b>09 · Inquiry test.</b> We contact you like a buyer would, by phone, form and message, after hours included.</li>
+        <li><b>10 · Your opportunity number.</b> What fixing each leak is worth, figured with your own numbers.</li>
+        <li><b>11 · 90-day roadmap.</b> Every fix, ranked by how much money it brings back.</li>
+        <li><b>12 · 45-minute walkthrough.</b> Every finding, together, with every question answered.</li>
       </ol>
       <div class="tags">
         <div><b>Credited to your build.</b><span>Move forward within 30 days and the $1,500 comes off.</span></div>
@@ -600,17 +613,16 @@
     <span class="eyebrow">Free message and conversion audit</span>
     <h2 style="font-size:clamp(28px,4vw,40px);margin-top:12px;max-width:22ch">See your business the way your buyers see it.</h2>
     <div class="audit-grid">
-      <div class="annot">
-        <div class="shot">
-          <img src="img/audit-oldsite.png" alt="A real phone screenshot of the current Persuasion First AI homepage, first screen">
-          <span class="circle" aria-hidden="true"></span>
-        </div>
-        <div class="notes">
-          <p class="note"><b>What the buyer sees:</b> "For home service companies and private practices," in capitals, above the headline.</p>
-          <p class="note"><b>Where they hesitate:</b> an owner who runs a law firm, a gym or a coaching business reads that line, decides the page isn't for them, and leaves before the headline gets a chance.</p>
-          <p class="note"><b>What I'd change first:</b> "Sales and marketing conversion consulting for small businesses," so every owner keeps reading.</p>
-        </div>
-      </div>
+      <figure class="audit-sample">
+        <!-- Desktop: three pages of the new audit fanned out. Mobile: the marked-up website page. -->
+        <div class="ph audit-main-ar" role="img" aria-label="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">[MISSING: img/audit-preview.jpg · 2400 × 1800 · drop file to replace]</div>
+        <div class="ph audit-mob-ar" role="img" aria-label="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">[MISSING: img/sample-website-page.png · 1632 × 2112 · drop file to replace]</div>
+      </figure>
+      <!-- When both files arrive, replace the two placeholder divs above with:
+      <picture>
+        <source media="(max-width:640px)" srcset="img/sample-website-page.png">
+        <img src="img/audit-preview.jpg" alt="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">
+      </picture> -->
       <div class="form-card" id="fd-card">
         <p>I look at your business the way a buyer does: your website on a phone, how you show up on Google and in AI search, and your recent ads and posts. You get screenshots of what a buyer sees, the belief that stops them from buying, and the first thing to fix.</p>
         <p style="margin-top:10px;font-weight:700">No call required. No pitch in your inbox.</p>

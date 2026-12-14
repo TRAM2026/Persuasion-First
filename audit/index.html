@@ -38,6 +38,15 @@
   .notes{margin-top:22px;display:grid;gap:16px}
   .note{font-family:var(--serif);font-style:italic;color:var(--oxblood);font-size:16px;line-height:1.4;padding-left:16px;border-left:2px solid var(--oxblood)}
   .note b{font-style:normal;font-weight:600}
+  .audit-sample{margin:0}
+  .audit-sample img{display:block;width:100%;height:auto}
+  .audit-sample .ph.audit-main-ar{aspect-ratio:2400/1800}
+  .audit-sample .ph.audit-mob-ar{aspect-ratio:1632/2112;display:none;max-width:340px;margin:0 auto}
+  @media(max-width:640px){
+    .audit-sample .ph.audit-main-ar{display:none}
+    .audit-sample .ph.audit-mob-ar{display:flex}
+  }
+  .ph{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--blush);border:1.5px dashed var(--oxblood);color:var(--oxblood);font-size:13px;font-weight:700;letter-spacing:.04em;padding:16px;line-height:1.5}
   .form-card label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
   .form-card .fd{margin-top:14px}
   .form-card input{width:100%;font-size:17px;padding:12px 13px;border:1px solid var(--tan);background:#fff;color:var(--ink);border-radius:2px;font-family:var(--sans)}
@@ -82,17 +91,16 @@
       <p class="sub">I look at your business the way a buyer does: your website on a phone, how you show up on Google and in AI search, and your recent ads and posts. You get screenshots of what a buyer sees, the belief that stops them from buying, and the first thing to fix.</p>
       <p class="sub" style="font-weight:700;margin-top:14px">No call required. No pitch in your inbox.</p>
     </div>
-    <div class="annot">
-      <div class="shot">
-        <img src="../img/audit-oldsite.png" alt="A real phone screenshot of the Persuasion First AI homepage, first screen">
-        <span class="circle" aria-hidden="true"></span>
-      </div>
-      <div class="notes">
-        <p class="note"><b>What the buyer sees:</b> "For home service companies and private practices," in capitals, above the headline.</p>
-        <p class="note"><b>Where they hesitate:</b> an owner who runs a law firm, a gym or a coaching business reads that line, decides the page isn't for them, and leaves before the headline gets a chance.</p>
-        <p class="note"><b>What I'd change first:</b> "Sales and marketing conversion consulting for small businesses," so every owner keeps reading.</p>
-      </div>
-    </div>
+    <figure class="audit-sample annot">
+      <!-- Desktop: three pages of the new audit fanned out. Mobile: the marked-up website page. -->
+      <div class="ph audit-main-ar" role="img" aria-label="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">[MISSING: img/audit-preview.jpg · 2400 × 1800 · drop file to replace]</div>
+      <div class="ph audit-mob-ar" role="img" aria-label="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">[MISSING: img/sample-website-page.png · 1632 × 2112 · drop file to replace]</div>
+      <!-- When both files arrive, replace the two placeholder divs with:
+      <picture>
+        <source media="(max-width:640px)" srcset="../img/sample-website-page.png">
+        <img src="../img/audit-preview.jpg" alt="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">
+      </picture> -->
+    </figure>
   </div>
 </section>
 

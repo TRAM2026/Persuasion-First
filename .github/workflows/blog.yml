@@ -1,0 +1,43 @@
+name: Rebuild blog from Medium
+
+# Pulls Amy's Medium RSS feed and regenerates blog/index.html.
+# Runs on every deploy to main, once a day, and on manual request.
+# Pushes by the built-in GITHUB_TOKEN do not retrigger workflows, so there is no loop.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'blog/index.html'
+  schedule:
+    - cron: '27 9 * * *'   # daily, 09:27 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-blog
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Regenerate blog from Medium RSS
+        run: node scripts/build-blog.mjs
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain blog/index.html)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add blog/index.html
+            git commit -m "Update blog from Medium feed"
+            git push
+          else
+            echo "No change to blog."
+          fi

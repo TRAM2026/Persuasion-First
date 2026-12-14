@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start Your Assessment | Persuasion First AI</title>
+<meta name="description" content="Give Amy everything she needs to start your $1,500 full assessment and pay. Your 7 days start when both are in.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F7F1E7;--ink:#211C19;--oxblood:#7D2435;--oxblood-deep:#651C2B;--blush:#EAD8D7;--tan:#D8C8B8;--muted:#6A6058;--serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:-.01em}
+  .eyebrow{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oxblood)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--oxblood);color:var(--paper);text-decoration:none;font-weight:700;font-size:17px;padding:16px 26px;border:0;border-radius:2px;cursor:pointer}
+  .btn:hover{background:var(--oxblood-deep)}
+  .btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
+  .masthead{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--tan)}
+  .masthead .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 32px}
+  .wordmark{font-family:var(--serif);font-weight:600;font-size:23px;color:var(--ink);text-decoration:none}
+  .masthead .btn{padding:11px 18px;font-size:15px}
+  .head{padding:56px 0 28px}
+  .head h1{font-size:clamp(30px,4.4vw,48px);margin-top:12px;max-width:20ch}
+  .head .sub{font-size:19px;margin-top:16px;max-width:60ch}
+  .top-grid{display:grid;grid-template-columns:1fr;gap:34px;margin-top:30px}
+  .sidebar{background:var(--blush);padding:24px}
+  .sidebar h3{font-size:18px}
+  .sidebar ol{list-style:none;counter-reset:a;margin-top:12px;display:grid;gap:9px}
+  .sidebar ol li{font-size:13.5px;line-height:1.4}
+  .sidebar ol li b{font-weight:700}
+  .sidebar .tags{margin-top:16px;border-top:1px solid var(--tan);padding-top:14px;display:grid;gap:8px}
+  .sidebar .tags b{font-family:var(--serif);font-weight:600;font-size:15px}
+  .sidebar .tags span{font-size:13.5px;color:var(--muted)}
+
+  form fieldset{border:0;border-top:1px solid var(--tan);padding:26px 0 8px;margin:0}
+  form legend{font-family:var(--serif);font-weight:600;font-size:22px;padding:0 0 10px}
+  .field{margin-bottom:16px;max-width:560px}
+  .field label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+  .req{color:var(--oxblood)}
+  .field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=url],.field input[type=number],.field textarea{width:100%;font-family:var(--sans);font-size:16px;padding:11px 12px;border:1px solid var(--tan);background:#fff;color:var(--ink);border-radius:2px}
+  .field textarea{min-height:88px;resize:vertical}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--oxblood)}
+  .field .help{font-size:13px;color:var(--muted);margin-top:5px}
+  .field .err{font-size:13px;color:var(--oxblood);font-weight:700;margin-top:5px;display:none}
+  .field.invalid input,.field.invalid textarea{border-color:var(--oxblood)}
+  .field.invalid .err{display:block}
+  .choices{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:4px}
+  .choices label{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:400}
+  .comp-row{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:12px;max-width:560px}
+  @media(min-width:520px){.comp-row{grid-template-columns:1fr 1fr}}
+  .pay{margin-top:30px;max-width:560px}
+  .pay .btn{width:100%}
+  .pay .note{font-size:14px;color:var(--muted);margin-top:12px}
+  footer.foot{background:var(--ink);color:var(--paper);margin-top:40px}
+  footer.foot .wrap{padding:28px 32px;font-size:15px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+  footer.foot a{color:var(--paper)}
+  @media(min-width:900px){ .top-grid{grid-template-columns:1.5fr .9fr;gap:48px;align-items:start} .sidebar{position:sticky;top:84px} }
+</style>
+</head>
+<body id="top">
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="../">Persuasion First AI</a>
+    <a class="btn" href="../#audit">Get My Free Audit</a>
+  </div>
+</header>
+
+<section class="head">
+  <div class="wrap">
+    <span class="eyebrow">The full assessment · $1,500 · 7 days</span>
+    <h1>Everything Amy needs to start your assessment, in one form.</h1>
+    <p class="sub">Fill this in once and pay below. Your 7 days start when both are in, and your walkthrough gets booked from your confirmation email.</p>
+
+    <div class="top-grid">
+      <form id="assess-form" novalidate>
+        <fieldset style="border-top:none;padding-top:8px">
+          <legend>You</legend>
+          <div class="field"><label>Name <span class="req">*</span></label><input type="text" name="Name" data-req><div class="err">Please add your name.</div></div>
+          <div class="field"><label>Business name <span class="req">*</span></label><input type="text" name="Business name" data-req><div class="err">Please add your business name.</div></div>
+          <div class="field"><label>Your role</label><input type="text" name="Your role"></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input type="email" name="Email" data-req data-email><div class="err">Please add a valid email.</div></div>
+          <div class="field"><label>Mobile <span class="req">*</span></label><input type="tel" name="Mobile" data-req><div class="err">Please add a mobile number.</div></div>
+          <div class="field"><label>City and state <span class="req">*</span></label><input type="text" name="City and state" data-req><div class="err">Please add your city and state.</div></div>
+          <div class="field"><label>Area you serve</label><input type="text" name="Area you serve"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Where buyers find you</legend>
+          <div class="field"><label>Website URL <span class="req">*</span></label><input type="url" name="Website URL" placeholder="https://" data-req><div class="err">Please add your website URL.</div></div>
+          <div class="field"><label>Main service page URLs (up to 3)</label><input type="url" name="Service page 1" placeholder="https://" style="margin-bottom:8px"><input type="url" name="Service page 2" placeholder="https://" style="margin-bottom:8px"><input type="url" name="Service page 3" placeholder="https://"></div>
+          <div class="field"><label>Google Business Profile link</label><input type="url" name="Google Business Profile" placeholder="https://"></div>
+          <div class="field"><label>Yelp</label><input type="url" name="Yelp" placeholder="https://"></div>
+          <div class="field"><label>Facebook page</label><input type="url" name="Facebook page" placeholder="https://"></div>
+          <div class="field"><label>Instagram</label><input type="url" name="Instagram" placeholder="https://"></div>
+          <div class="field"><label>YouTube</label><input type="url" name="YouTube" placeholder="https://"></div>
+          <div class="field"><label>TikTok</label><input type="url" name="TikTok" placeholder="https://"></div>
+          <div class="field"><label>LinkedIn</label><input type="url" name="LinkedIn" placeholder="https://"></div>
+          <div class="field"><label>Substack or Medium</label><input type="url" name="Substack or Medium" placeholder="https://"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your ads</legend>
+          <div class="field"><label>Are you running ads now?</label>
+            <div class="choices"><label><input type="radio" name="Running ads now" value="Yes"> Yes</label><label><input type="radio" name="Running ads now" value="No"> No</label></div>
+          </div>
+          <div class="field"><label>Which platforms</label>
+            <div class="choices">
+              <label><input type="checkbox" name="Ad platforms" value="Meta"> Meta</label>
+              <label><input type="checkbox" name="Ad platforms" value="Google"> Google</label>
+              <label><input type="checkbox" name="Ad platforms" value="YouTube"> YouTube</label>
+              <label><input type="checkbox" name="Ad platforms" value="TikTok"> TikTok</label>
+              <label><input type="checkbox" name="Ad platforms" value="LinkedIn"> LinkedIn</label>
+              <label><input type="checkbox" name="Ad platforms" value="Other"> Other</label>
+            </div>
+          </div>
+          <div class="field"><label>Facebook page name the ads run under</label><input type="text" name="Facebook page name for ads"></div>
+          <div class="field"><label>Monthly ad spend</label>
+            <div class="choices">
+              <label><input type="radio" name="Monthly ad spend" value="Under $1,000"> Under $1,000</label>
+              <label><input type="radio" name="Monthly ad spend" value="$1,000 to $5,000"> $1,000 to $5,000</label>
+              <label><input type="radio" name="Monthly ad spend" value="$5,000 to $15,000"> $5,000 to $15,000</label>
+              <label><input type="radio" name="Monthly ad spend" value="Over $15,000"> Over $15,000</label>
+            </div>
+          </div>
+          <div class="field"><label>Do you work with an agency now?</label>
+            <div class="choices"><label><input type="radio" name="Works with agency" value="Yes"> Yes</label><label><input type="radio" name="Works with agency" value="No"> No</label></div>
+            <input type="text" name="Agency name" placeholder="Agency name" style="margin-top:10px">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your competitors</legend>
+          <p style="font-size:14px;color:var(--muted);margin-bottom:14px">Top 3, newest-known first. At least one is required.</p>
+          <div class="comp-row"><input type="text" name="Competitor 1 name" placeholder="Competitor 1 name" data-req data-group="comp"><input type="url" name="Competitor 1 website" placeholder="Website (https://)" data-req data-group="comp"></div>
+          <div class="field err" id="comp-err" style="display:none;margin-top:-4px">Please add at least one competitor with a name and website.</div>
+          <div class="comp-row"><input type="text" name="Competitor 2 name" placeholder="Competitor 2 name"><input type="url" name="Competitor 2 website" placeholder="Website (https://)"></div>
+          <div class="comp-row"><input type="text" name="Competitor 3 name" placeholder="Competitor 3 name"><input type="url" name="Competitor 3 website" placeholder="Website (https://)"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your buyers</legend>
+          <div class="field"><label>Who is your best customer?</label><textarea name="Best customer"></textarea></div>
+          <div class="field"><label>What do they buy from you most?</label><textarea name="What they buy most"></textarea></div>
+          <div class="field"><label>What questions or worries do you hear before someone buys?</label><textarea name="Questions or worries before buying"></textarea></div>
+          <div class="field"><label>Why do people say no or go quiet?</label><textarea name="Why people say no or go quiet"></textarea></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your numbers</legend>
+          <p style="font-size:14px;color:var(--muted);margin-bottom:14px">Used only for your opportunity number. Best guesses are fine.</p>
+          <div class="field"><label>Average customer value ($)</label><input type="number" name="Average customer value" min="0"></div>
+          <div class="field"><label>Inquiries a month</label><input type="number" name="Inquiries a month" min="0"></div>
+          <div class="field"><label>How many of those become customers, a month</label><input type="number" name="Inquiries that become customers a month" min="0"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Inquiry test</legend>
+          <div class="field"><label>Main business phone</label><input type="tel" name="Main business phone"></div>
+          <div class="field"><label>Contact form URL</label><input type="url" name="Contact form URL" placeholder="https://"></div>
+          <div class="field"><label>Online booking link if you have one</label><input type="url" name="Online booking link" placeholder="https://"></div>
+          <div class="field"><label>Business hours</label><input type="text" name="Business hours"><div class="help">During your 7 days we contact your business the way a buyer would, by phone, form and message, after hours included.</div></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Anything else</legend>
+          <div class="field"><label>What would make this assessment worth it for you?</label><textarea name="What would make it worth it"></textarea></div>
+          <div class="field"><label>Anything Amy should know before she starts?</label><textarea name="Anything Amy should know"></textarea></div>
+        </fieldset>
+
+        <div class="pay">
+          <button class="btn" id="pay-btn" type="submit">Send my details</button>
+          <p class="note" id="pay-note">Amy emails you to confirm your start date and payment. Move forward with a build within 30 days and the $1,500 comes off.</p>
+        </div>
+      </form>
+
+      <aside class="sidebar">
+        <span class="eyebrow">What the $1,500 covers</span>
+        <h3 style="margin-top:8px">The full assessment</h3>
+        <ol>
+          <li><b>01 · Website review.</b> Homepage and main service pages on a phone and a desktop, with a rewritten headline and call to action.</li>
+          <li><b>02 · Google search.</b> 20 real buyer searches in Google and the Map Pack.</li>
+          <li><b>03 · AI search.</b> The same 20 searches in ChatGPT, Perplexity and Gemini.</li>
+          <li><b>04 · Listings.</b> Google, Bing, Yelp, Facebook and the sites AI reads.</li>
+          <li><b>05 · Reviews.</b> Rating, count, how recent and owner replies.</li>
+          <li><b>06 · Competitor analysis.</b> Your top 3, side by side.</li>
+          <li><b>07 · Buyer belief map.</b> What your buyers believe before they buy, in their own words.</li>
+          <li><b>08 · Channel check.</b> Does each channel tell the same story?</li>
+          <li><b>09 · Inquiry test.</b> We contact you like a buyer would, after hours included.</li>
+          <li><b>10 · Your opportunity number.</b> What fixing each leak is worth.</li>
+          <li><b>11 · 90-day roadmap.</b> Every fix, ranked by how much money it brings back.</li>
+          <li><b>12 · 45-minute walkthrough.</b> Every finding, together.</li>
+        </ol>
+        <div class="tags">
+          <div><b>Credited to your build.</b><span>Move forward within 30 days and the $1,500 comes off.</span></div>
+          <div><b>Yours to keep.</b><span>The report, the test results and the roadmap belong to you, even if you never hire me.</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="../img/pfai-seal.svg" alt="Persuasion First AI seal" style="width:88px;height:auto">
+    <div>Persuasion First AI · Atlanta, GA · <a href="mailto:amy@persuasionfirstai.com">amy@persuasionfirstai.com</a></div>
+  </div>
+</footer>
+
+<script>
+// Leave this empty until Amy has a Stripe payment link. Empty => submit saves the form and goes to the thanks page.
+var STRIPE_LINK = "";
+var LEAD_ENDPOINT = "https://formsubmit.co/ajax/amy@persuasionfirstai.com";
+
+(function(){
+  var form=document.getElementById('assess-form');
+  var btn=document.getElementById('pay-btn');
+  var note=document.getElementById('pay-note');
+  // button + note wording depends on STRIPE_LINK
+  if(STRIPE_LINK){
+    btn.textContent='Pay $1,500 and start my assessment';
+    note.textContent='Secure payment through Stripe. Move forward with a build within 30 days and the $1,500 comes off.';
+  }
+
+  function emailValid(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+  function fieldOf(el){ return el.closest('.field'); }
+
+  function validate(){
+    var ok=true, first=null;
+    form.querySelectorAll('.field.invalid').forEach(function(f){f.classList.remove('invalid');});
+    document.getElementById('comp-err').style.display='none';
+    // simple required (non-group)
+    form.querySelectorAll('[data-req]:not([data-group])').forEach(function(el){
+      var bad = !el.value.trim() || (el.hasAttribute('data-email') && !emailValid(el.value.trim()));
+      if(bad){ var f=fieldOf(el); if(f){f.classList.add('invalid');} ok=false; if(!first) first=el; }
+    });
+    // competitor group: at least one name + website (row 1 required)
+    var c1n=form.querySelector('[name="Competitor 1 name"]');
+    var c1w=form.querySelector('[name="Competitor 1 website"]');
+    if(!c1n.value.trim() || !c1w.value.trim()){
+      document.getElementById('comp-err').style.display='block'; ok=false; if(!first) first=c1n;
+    }
+    if(first){ first.focus(); first.scrollIntoView({behavior:'smooth',block:'center'}); }
+    return ok;
+  }
+
+  function collect(){
+    var data={_subject:"New assessment intake", _captcha:"false"};
+    var seen={};
+    form.querySelectorAll('input,textarea').forEach(function(el){
+      if(!el.name) return;
+      if((el.type==='checkbox'||el.type==='radio') && !el.checked) return;
+      if(seen[el.name]){ data[el.name]=data[el.name]+', '+el.value; }
+      else { data[el.name]=el.value; seen[el.name]=true; }
+    });
+    return data;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!validate()) return;
+    var data=collect();
+    btn.disabled=true; btn.textContent='Saving…';
+    // keepalive lets the request finish even after we navigate away
+    try{
+      fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data),keepalive:true}).catch(function(){});
+    }catch(err){}
+    if(STRIPE_LINK){
+      var sep = STRIPE_LINK.indexOf('?')>-1 ? '&' : '?';
+      window.location.href = STRIPE_LINK + sep + 'prefilled_email=' + encodeURIComponent((data.Email||'').trim());
+    } else {
+      window.location.href = 'thanks/';
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
