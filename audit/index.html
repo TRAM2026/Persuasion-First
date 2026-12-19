@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Audit | Persuasion First AI</title>
-<meta name="description" content="A free message and conversion audit for small business owners. Screenshots of what a buyer sees, the belief that stops them, and your first fix, in your inbox within 48 hours.">
+<meta name="description" content="A free website and marketing audit for service business owners. Screenshots of what a prospect sees, where they give up, and your first fix, in your inbox within 48 hours.">
 <link rel="icon" href="../pfai-monogram-favicon-512.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,11 @@
   .btn:hover{background:var(--oxblood-deep)}
   .btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
   .masthead{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--tan)}
-  .masthead .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 32px}
+  .masthead .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 32px}
+  .brand{display:flex;flex-direction:column;gap:1px}
   .wordmark{font-family:var(--serif);font-weight:600;font-size:23px;color:var(--ink);text-decoration:none}
+  .brand .tag{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+  .ftag{font-family:var(--sans);font-size:13px;color:#CFC5B8}
   .masthead .btn{padding:11px 18px;font-size:15px}
   .hero{padding:64px 0 24px}
   .hero h1{font-size:clamp(34px,5vw,58px);margin-top:14px;max-width:18ch}
@@ -76,7 +79,10 @@
 
 <header class="masthead">
   <div class="wrap">
-    <a class="wordmark" href="../">Persuasion First AI</a>
+    <div class="brand">
+      <a class="wordmark" href="../">Persuasion First AI</a>
+      <span class="tag">Persuade your prospects. Then use AI to grow.</span>
+    </div>
     <a class="btn" href="#form">Get My Free Audit</a>
   </div>
 </header>
@@ -86,20 +92,17 @@
   <div class="wrap top-grid">
     <div>
       <img src="../img/pfai-monogram.png" alt="Persuasion First AI monogram" style="width:112px;height:auto;transform:rotate(-6deg);margin-bottom:20px">
-      <span class="eyebrow">Free message and conversion audit</span>
-      <h1>See your business the way your buyers see it, in 48 hours.</h1>
-      <p class="sub">I look at your business the way a buyer does: your website on a phone, how you show up on Google and in AI search, and your recent ads and posts. You get screenshots of what a buyer sees, the belief that stops them from buying, and the first thing to fix.</p>
-      <p class="sub" style="font-weight:700;margin-top:14px">No call required. No pitch in your inbox.</p>
+      <span class="eyebrow">Free website and marketing audit</span>
+      <h1>See your business the way your prospects see it, in 48 hours.</h1>
+      <p class="sub">I look at your business the way a prospect does: your website on a phone, where you show up on Google and in ChatGPT, your reviews, and how fast your business answers. You get screenshots of what a prospect sees, where they give up, and the first thing to fix.</p>
+      <p class="sub" style="font-weight:700;margin-top:14px">No sales call. No sales pitch in your inbox.</p>
     </div>
-    <figure class="audit-sample annot">
-      <!-- Desktop: three pages of the new audit fanned out. Mobile: the marked-up website page. -->
-      <div class="ph audit-main-ar" role="img" aria-label="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">[MISSING: img/audit-preview.jpg · 2400 × 1800 · drop file to replace]</div>
-      <div class="ph audit-mob-ar" role="img" aria-label="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">[MISSING: img/sample-website-page.png · 1632 × 2112 · drop file to replace]</div>
-      <!-- When both files arrive, replace the two placeholder divs with:
+    <figure class="audit-sample">
+      <!-- Desktop: three pages of the audit fanned out. Mobile: the marked-up website page. -->
       <picture>
-        <source media="(max-width:640px)" srcset="../img/sample-website-page.png">
-        <img src="../img/audit-preview.jpg" alt="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink.">
-      </picture> -->
+        <source media="(max-width:640px)" srcset="../img/sample-website-page.jpg">
+        <img src="../img/audit-preview.jpg" alt="Sample Persuasion First AI audit: a marked-up phone screenshot of a homepage with three notes in red ink." width="2400" height="1800" loading="lazy">
+      </picture>
     </figure>
   </div>
 </section>
@@ -119,7 +122,7 @@
 <section class="section" id="form">
   <div class="wrap">
     <div style="max-width:520px">
-      <span class="eyebrow">Free message and conversion audit</span>
+      <span class="eyebrow">Free website and marketing audit</span>
       <h2 style="font-size:clamp(26px,3.4vw,34px);margin-top:12px">Request your audit</h2>
       <div class="form-card" id="fd-card">
         <div class="fd"><label for="v_name">Name</label><input id="v_name" autocomplete="name"></div>
@@ -137,6 +140,7 @@
 <footer class="foot">
   <div class="wrap" style="display:flex;flex-direction:column;align-items:center;gap:16px">
     <img src="../img/pfai-monogram.png" alt="Persuasion First AI monogram" style="width:88px;height:auto">
+    <div class="ftag">Persuade your prospects. Then use AI to grow.</div>
     <div>Persuasion First AI · Atlanta, GA · <a href="mailto:amy@persuasionfirstai.com">amy@persuasionfirstai.com</a></div>
   </div>
 </footer>
@@ -168,7 +172,7 @@ document.getElementById('v_submit').addEventListener('click', async function(){
     fetch(VIS_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:"New free audit request (audit landing page)", _captcha:"false", name, business, city, email, phone})}).catch(function(){});
   }catch(e){}
   await new Promise(function(r){ setTimeout(r,700); });
-  document.getElementById('fd-card').innerHTML='<h2>Got it'+(name?', '+name.split(' ')[0]:'')+'.</h2><p style="margin-top:12px">I\'ll look at '+(business?'<b>'+business.replace(/</g,'&lt;')+'</b>':'your business')+' the way a buyer does and send your screenshots, the belief that stops them, and the first fix to <b>'+email.replace(/</g,'&lt;')+'</b> within 48 hours.</p>';
+  document.getElementById('fd-card').innerHTML='<h2>Got it'+(name?', '+name.split(' ')[0]:'')+'.</h2><p style="margin-top:12px">I\'ll look at '+(business?'<b>'+business.replace(/</g,'&lt;')+'</b>':'your business')+' the way a prospect does and send your screenshots, where they give up, and the first fix to <b>'+email.replace(/</g,'&lt;')+'</b> within 48 hours.</p>';
 });
 </script>
 
