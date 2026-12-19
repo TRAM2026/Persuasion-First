@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#211C19;--oxblood:#9A2B3B;--muted:#8A8178;--navy:#1F4E79;--serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif;--hand:"Caveat",cursive}
+  html,body{margin:0}
+  .sheet{position:relative;width:1632px;height:2112px;background:#FCFBF8;font-family:var(--sans);color:var(--ink);overflow:hidden}
+  .pad{position:absolute;inset:0;padding:104px 112px}
+  .hd{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:22px;letter-spacing:.18em;text-transform:uppercase}
+  .hd .l{color:var(--oxblood)}
+  .hd .r{color:var(--muted)}
+  .rule{height:2px;background:#E4DCCF;margin:26px 0 0}
+  h1{font-family:var(--serif);font-weight:600;font-size:92px;line-height:1.02;letter-spacing:-.01em;margin-top:48px}
+  .sub{font-size:33px;color:var(--muted);margin-top:22px;max-width:30ch}
+  .ft{position:absolute;left:112px;right:112px;bottom:92px;display:flex;justify-content:space-between;align-items:center;font-size:24px}
+  .ft .l{color:var(--muted)}
+  .ft .r{color:var(--oxblood);font-weight:700}
+  .ft-rule{position:absolute;left:112px;right:112px;bottom:150px;height:2px;background:#E4DCCF}
+
+  /* phone */
+  .phone{position:absolute;left:150px;top:556px;width:600px;height:1232px;background:#111;border-radius:60px;padding:18px;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+  .screen{position:relative;width:100%;height:100%;background:#fff;border-radius:44px;overflow:hidden;font-size:22px}
+  .stat{display:flex;justify-content:space-between;align-items:center;padding:16px 28px 6px;font-weight:700;font-size:22px;color:#111}
+  .stat .dots{letter-spacing:3px}
+  .appbar{display:flex;justify-content:space-between;align-items:center;padding:8px 24px 16px}
+  .appbar .brand{color:var(--navy);font-weight:700;font-size:26px}
+  .burger{width:34px;height:3px;background:#333;position:relative}
+  .burger::before,.burger::after{content:"";position:absolute;left:0;width:34px;height:3px;background:#333}
+  .burger::before{top:-10px}.burger::after{top:10px}
+  .hero-img{width:100%;height:300px;object-fit:cover;display:block}
+  .scr-body{padding:26px 28px 0}
+  .scr-h{color:var(--navy);font-family:var(--sans);font-weight:700;font-size:40px;line-height:1.1}
+  .scr-p{color:#555;font-size:24px;line-height:1.35;margin-top:16px}
+  .scr-btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:26px;padding:20px 34px;border-radius:8px;margin-top:26px}
+  .scr-sv{font-weight:700;font-size:30px;margin-top:34px;color:#222}
+  .scr-list div{font-size:26px;color:#444;padding:20px 0;border-bottom:1px solid #eee}
+  .scr-rev{position:absolute;left:0;right:0;bottom:0;border-top:1px solid #eee;padding:18px 28px;color:#888;font-size:24px;background:#fff}
+  .scr-rev .st{color:#C9A227;letter-spacing:2px}
+
+  /* annotations */
+  .ann{position:absolute;font-family:var(--hand);color:var(--oxblood);font-weight:700;font-size:46px;line-height:1.12}
+  .ann b{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border:3px solid var(--oxblood);border-radius:50%;font-size:34px;margin-right:12px;vertical-align:-6px}
+  #a1{left:980px;top:548px;width:520px}
+  #a2{left:1010px;top:1206px;width:500px}
+  #a3{left:980px;top:1486px;width:540px}
+
+  svg.overlay{position:absolute;inset:0;width:1632px;height:2112px;pointer-events:none}
+  .ink{fill:none;stroke:var(--oxblood);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="pad">
+    <div class="hd"><span class="l">Persuasion First AI · Sample Audit</span><span class="r">Page 1 of 3</span></div>
+    <div class="rule"></div>
+    <h1>What a prospect sees on a phone</h1>
+    <div class="sub">Homepage, first screen. This is where most prospects decide to stay or leave.</div>
+  </div>
+
+  <!-- phone -->
+  <div class="phone">
+    <div class="screen">
+      <div class="stat"><span>9:41</span><span class="dots">••• ▮</span></div>
+      <div class="appbar"><span class="brand">Brightside Family Dental</span><span class="burger"></span></div>
+      <img class="hero-img" src="../img/dental-reception.jpg" alt="">
+      <div class="scr-body">
+        <div class="scr-h">Quality Dental Care for the Whole Family</div>
+        <div class="scr-p">Welcome! Our friendly team offers comprehensive dental services in a comfortable, modern environment.</div>
+        <div class="scr-btn">Request Appointment</div>
+        <div class="scr-sv">Our Services</div>
+        <div class="scr-list"><div>Cleanings &amp; Exams</div><div>Fillings &amp; Crowns</div><div>Implants</div></div>
+      </div>
+      <div class="scr-rev"><span class="st">★★★★★</span> What our patients say ›</div>
+    </div>
+  </div>
+
+  <!-- annotations -->
+  <div class="ann" id="a1"><b>1</b>Every dentist in town says this. Nothing here tells me why you.</div>
+  <div class="ann" id="a2"><b>2</b>Asks me to commit before I trust you. Show me open times instead.</div>
+  <div class="ann" id="a3"><b>3</b>212 five-star reviews, buried 4 scrolls down. Most prospects never get here.</div>
+
+  <!-- circles + arrows -->
+  <svg class="overlay" viewBox="0 0 1632 2112">
+    <!-- circle around headline -->
+    <ellipse class="ink" cx="430" cy="1058" rx="252" ry="66" transform="rotate(-4 430 1058)"/>
+    <!-- arrow 1 to headline -->
+    <path class="ink" d="M970 690 C 830 800, 740 940, 672 1032"/>
+    <path class="ink" d="M672 1032 l 46 -14 M672 1032 l 6 -46"/>
+    <!-- circle around button -->
+    <ellipse class="ink" cx="352" cy="1283" rx="190" ry="52" transform="rotate(-3 352 1283)"/>
+    <!-- arrow 2 to button -->
+    <path class="ink" d="M1000 1268 C 820 1292, 680 1292, 548 1288"/>
+    <path class="ink" d="M548 1288 l 42 -18 M548 1288 l 36 24"/>
+    <!-- underline under reviews + arrow 3 -->
+    <path class="ink" d="M196 1742 C 360 1760, 540 1760, 712 1742"/>
+    <path class="ink" d="M968 1596 C 880 1664, 800 1702, 724 1734"/>
+    <path class="ink" d="M724 1734 l 44 2 M724 1734 l 18 -40"/>
+  </svg>
+
+  <div class="ft-rule"></div>
+  <div class="ft"><span class="l">Sample practice shown for illustration</span><span class="r">persuasionfirstai.com</span></div>
+</div>
+</body>
+</html>

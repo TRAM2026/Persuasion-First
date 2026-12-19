@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#211C19;--oxblood:#7D2435;--muted:#8A8178;--navy:#1F4E79;--serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif;--hand:"Caveat",cursive}
+  .sheet{position:relative;width:1632px;height:2112px;background:#FCFBF8;font-family:var(--sans);color:var(--ink);overflow:hidden}
+  .pad{position:absolute;inset:0;padding:104px 112px}
+  .hd{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:22px;letter-spacing:.18em;text-transform:uppercase}
+  .hd .l{color:var(--oxblood)}.hd .r{color:var(--muted)}
+  .rule{height:2px;background:#E4DCCF;margin:26px 0 0}
+  h1{font-family:var(--serif);font-weight:600;font-size:88px;line-height:1.03;letter-spacing:-.01em;margin-top:48px;max-width:15ch}
+  .ask{margin-top:54px;background:#F1EEE8;border:2px solid #E4DCCF;border-radius:999px;padding:34px 46px;font-size:38px;color:#3A352F;max-width:1100px}
+  .note{font-family:var(--hand);color:var(--oxblood);font-weight:700;font-size:50px;line-height:1.12;margin-top:50px;max-width:20ch}
+  .ans{font-size:36px;color:#4A443D;line-height:1.3;margin-top:46px;max-width:26ch}
+  .rows{margin-top:40px}
+  .rows div{font-size:34px;color:#3A352F;padding:26px 0;border-bottom:1px solid #EAE3D6;display:flex;align-items:center;gap:20px}
+  .rows .x{color:var(--oxblood);font-weight:700;font-family:var(--serif)}
+  .ft{position:absolute;left:112px;right:112px;bottom:92px;display:flex;justify-content:space-between;align-items:center;font-size:24px}
+  .ft .l{color:var(--muted)}.ft .r{color:var(--oxblood);font-weight:700}
+  .ft-rule{position:absolute;left:112px;right:112px;bottom:150px;height:2px;background:#E4DCCF}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="pad">
+    <div class="hd"><span class="l">Persuasion First AI · Sample Audit</span><span class="r">Page 2 of 3</span></div>
+    <div class="rule"></div>
+    <h1>Where ChatGPT skips your prospects</h1>
+    <div class="ask">"Is there a dentist near me that's good with nervous patients?"</div>
+    <div class="note">Your reviews say "gentle" 47 times. ChatGPT never reads them.</div>
+    <div class="ans">ChatGPT names three practices nearby, so I'll book whoever it names first.</div>
+    <div class="rows">
+      <div><span class="x">✕</span> Your listings don't say who you help.</div>
+      <div><span class="x">✕</span> Your reviews aren't where AI looks.</div>
+      <div><span class="x">✕</span> So the answer never includes you.</div>
+    </div>
+  </div>
+  <div class="ft-rule"></div>
+  <div class="ft"><span class="l">Sample practice shown for illustration</span><span class="r">persuasionfirstai.com</span></div>
+</div>
+</body>
+</html>
