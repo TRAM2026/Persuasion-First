@@ -248,6 +248,64 @@
     .sticky .btn.ghost{background:transparent}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* ===== Layout revision: bigger section labels, image columns, blocked cards ===== */
+  .eyebrow{font-size:16px;letter-spacing:.12em}
+  .btn.big{font-size:19px;padding:18px 36px}
+  .btn.xl{font-size:22px;padding:22px 46px}
+  .cta-center{display:flex;justify-content:center;margin-top:40px}
+
+  /* hero-lower: CTA beside growth illustration */
+  .hl-cta{display:grid;grid-template-columns:1fr;gap:30px;margin-top:40px;align-items:center}
+  .hl-cta-text .under,.hl-cta-text .industry-line{max-width:none}
+  .hl-img{margin:0}
+  .hl-img img{display:block;width:auto;max-width:100%;max-height:460px;height:auto;margin:0 auto}
+  @media(min-width:860px){.hl-cta{grid-template-columns:1.15fr .85fr;gap:52px}}
+
+  /* recognition: standout block header, carded issues, centered closing */
+  .block-head{font-family:var(--sans);font-weight:700;font-size:23px;letter-spacing:.01em;color:var(--oxblood);margin-top:54px;line-height:1.2}
+  .reco-list.carded{margin-top:26px;gap:22px}
+  .reco-list.carded .reco-item{border:1px solid var(--tan);border-radius:10px;background:#FBF6EE;padding:28px 30px;align-content:start}
+  @media(min-width:860px){.reco-list.carded{grid-template-columns:1fr 1fr;gap:24px}.reco-list.carded .reco-item{border:1px solid var(--tan)}}
+  .closing-line.center{text-align:center;max-width:38ch;margin-left:auto;margin-right:auto;font-size:25px}
+
+  /* generic two-column text + illustration */
+  .img-split{display:grid;grid-template-columns:1fr;gap:36px;align-items:center;margin-top:0}
+  .img-split .ill{margin:0}
+  .img-split .ill img{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;border-radius:8px}
+  @media(min-width:860px){
+    .img-split{grid-template-columns:1.12fr .88fr;gap:54px}
+    .img-split.rev{grid-template-columns:.88fr 1.12fr}
+    .img-split.rev .ill{order:-1}
+  }
+
+  /* the "sameness" phrases, styled as a wall */
+  .examples{max-width:none;gap:12px}
+  .examples li{font-family:var(--serif);font-weight:600;font-style:normal;font-size:22px;color:var(--ink);background:#fff;border:1px solid var(--tan);border-left:5px solid var(--oxblood);padding:14px 20px}
+
+  /* proof: 90 / 5 spread right with a divider */
+  .proof-split{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;margin-top:30px}
+  .numerals.spread{justify-content:space-between;gap:0}
+  .numerals.spread .num{flex:1;text-align:center;padding:0 20px}
+  .numerals.spread .num+.num{border-left:2px solid var(--tan)}
+  .numerals.spread .n{font-size:clamp(100px,14vw,160px)}
+  .numerals.spread .l{font-size:19px;max-width:none;margin:12px auto 0}
+  @media(min-width:860px){.proof-split{grid-template-columns:1fr 1fr;gap:56px}}
+
+  /* offer steps aligned on one column */
+  .step-row{grid-template-columns:250px 1fr;gap:28px}
+  .step-row .s{white-space:normal}
+  @media(max-width:620px){.step-row{grid-template-columns:1fr;gap:6px}}
+
+  /* assessment emphasis */
+  .assess .tags{gap:22px 44px}
+  .assess .tags div b{font-size:21px}
+  .assess .tags div span{font-size:16px;margin-top:4px}
+  .assess .btn{font-size:19px;padding:18px 36px}
+
+  /* add-on centered */
+  .addon{text-align:center;max-width:860px;margin-left:auto;margin-right:auto;padding:28px 32px;font-size:19px}
+  .addon b{font-size:20px}
 </style>
 </head>
 <body id="top">
@@ -316,10 +374,15 @@
         <p>A client who stays is worth years of revenue. When the follow-up is slow and nobody asks for a review, that client drifts to whoever reached out last.</p>
       </div>
     </div>
-    <a class="btn" href="#audit">Get My Free Audit</a>
-    <p class="under">Free. No sales call. Your screenshots and your first fix arrive within 48 hours.</p>
-    <p class="industry-line">For medical and dental practices, med spas, law and accounting firms, health and wellness businesses, home service providers and more. No company is too small or too big to stand out from its competition.</p>
-    <p class="under">Scroll to the bottom of this page to see a sample of the free audit: a real phone screenshot of a business website, marked up in red to show where a prospect would leave.</p>
+    <div class="hl-cta">
+      <div class="hl-cta-text">
+        <a class="btn xl" href="#audit">Get My Free Audit</a>
+        <p class="under">Free. No sales call. Your screenshots and your first fix arrive within 48 hours.</p>
+        <p class="industry-line">For medical and dental practices, med spas, law and accounting firms, health and wellness businesses, home service providers and more. No company is too small or too big to stand out from its competition.</p>
+        <p class="under">Scroll to the bottom of this page to see a sample of the free audit: a real phone screenshot of a business website, marked up in red to show where a prospect would leave.</p>
+      </div>
+      <figure class="hl-img"><img src="img/ill-growth.jpg" alt="A business owner climbing stairs out of a maze toward a rising growth arrow" width="1500" height="2000" loading="lazy"></figure>
+    </div>
   </div>
 </section>
 
@@ -333,8 +396,8 @@
       <p>Most service businesses don't have a marketing department, so you did what every owner gets told to do. You hired an agency, you ran Facebook and Google ads, and you posted on Instagram, even in the weeks when you had no time to post. Some people called or filled out the form. Not enough of them became clients.</p>
       <p>You didn't do anything wrong, and you didn't waste money because you made a bad choice. You followed the same plan every owner gets handed. The trouble is that the agency wrote your website and your ads with AI, from the same playbook it uses for your competitors. When your website sounds like every company you compete with, a prospect has no reason to call you first, so the prospect calls whoever is cheaper or closer.</p>
     </div>
-    <p class="eyebrow" style="margin-top:36px">Most owners recognize at least one of these</p>
-    <div class="reco-list">
+    <p class="block-head">Most owners recognize at least one of these</p>
+    <div class="reco-list carded">
       <div class="reco-item">
         <div class="k">Burned by an agency</div>
         <p>You paid an agency for months, and you still can't say what you got for the money. You were right to question those monthly reports. The Solution Blueprint shows what each ad, post and listing brings in, in dollars.</p>
@@ -353,13 +416,14 @@
         <p>You're the owner, the salesperson and the marketing department, and marketing gets whatever time is left at 10 PM. You need a strategist who understands your business and builds a plan your team can run without you.</p>
       </div>
     </div>
-    <p class="closing-line">Sound familiar? Then you already know more ads were never going to fix this.</p>
+    <p class="closing-line center">Sound familiar? Then you already know more ads were never going to fix this.</p>
   </div>
 </section>
 
 <!-- 3. WHY EVERY AGENCY WEBSITE SOUNDS THE SAME -->
 <section class="section" id="why">
-  <div class="wrap">
+  <div class="wrap img-split">
+    <div class="is-text">
     <span class="eyebrow">Why it keeps happening</span>
     <h2 style="font-size:clamp(28px,4vw,42px);margin-top:12px;max-width:22ch">Most agencies write your website with AI. That's why your website sounds like everyone else's.</h2>
     <p style="margin-top:18px">Most digital agencies are built to plug and play. An agency has a lot of clients and short deadlines, so the agency runs your business through the same playbook your competitors' agencies use and has AI write the words. AI writes by copying what is already out there, so every website in your industry ends up saying the same thing:</p>
@@ -371,6 +435,10 @@
       <li>"Experience the difference."</li>
     </ul>
     <p style="margin-top:22px">Try the swap test. Put a competitor's name on your homepage. If the page still reads fine, prospects will never see you as the leader in your market. They'll see one more company on the list.</p>
+    </div>
+    <figure class="ill"><img src="img/ill-sameness.jpg" alt="A laptop with a megaphone broadcasting identical generic marketing phrases to a crowd" width="1500" height="2000" loading="lazy"></figure>
+  </div>
+  <div class="wrap">
     <div class="statblock">
       <div class="big">14% &amp; 17%</div>
       <div>
@@ -395,7 +463,8 @@
 
 <!-- 5. AMY'S STORY -->
 <section class="section" id="story">
-  <div class="wrap">
+  <div class="wrap img-split rev">
+    <div class="is-text">
     <span class="eyebrow">Why I know this works</span>
     <h2 style="font-size:clamp(28px,4vw,44px);margin-top:12px;max-width:20ch">We paid an agency over $25,000 and got zero clients.</h2>
     <div style="margin-top:8px">
@@ -407,6 +476,8 @@
       <p style="margin-top:18px">Those ads brought 90 women into our sales pipeline and turned 5 of them into high-ticket coaching clients, and our Instagram grew to 100,000 followers.</p>
       <p class="closing-line" style="margin-top:30px">Does that sound like the last agency you hired?</p>
     </div>
+    </div>
+    <figure class="ill"><img src="img/ill-agency.jpg" alt="An agency machine fed $25,000 and brand colors, producing generic ads and an empty clients waiting room" width="1500" height="2000" loading="lazy"></figure>
   </div>
 </section>
 
@@ -415,10 +486,12 @@
   <div class="wrap">
     <span class="eyebrow">Owners who already tried an agency</span>
     <h2 style="font-size:clamp(28px,4vw,42px);margin-top:12px;max-width:22ch">Owners don't need another agency. They need a strategist who gets them.</h2>
-    <p style="margin-top:18px">These owners came to me after an agency handed them the same playbook their competitors got. What they needed was someone who would take the time to understand their business, their vision and the people they serve, and then find where prospects were slipping through the cracks.</p>
-    <div class="numerals" style="margin-top:40px">
-      <div class="num"><div class="n">90</div><div class="l">women brought into the sales pipeline</div></div>
-      <div class="num"><div class="n">5</div><div class="l">high-ticket coaching clients closed</div></div>
+    <div class="proof-split">
+      <p style="margin-top:0">These owners came to me after an agency handed them the same playbook their competitors got. What they needed was someone who would take the time to understand their business, their vision and the people they serve, and then find where prospects were slipping through the cracks.</p>
+      <div class="numerals spread">
+        <div class="num"><div class="n">90</div><div class="l">women brought into the sales pipeline</div></div>
+        <div class="num"><div class="n">5</div><div class="l">high-ticket coaching clients closed</div></div>
+      </div>
     </div>
     <div class="quotes">
       <div class="quote-card">
@@ -443,13 +516,14 @@
         </blockquote>
       </div>
     </div>
-    <div style="margin-top:40px"><a class="btn" href="#audit">Get My Free Audit</a></div>
+    <div class="cta-center"><a class="btn xl" href="#audit">Get My Free Audit</a></div>
   </div>
 </section>
 
 <!-- 7. HOW SERVICE BUSINESSES WIN (THE BELIEF HOOK METHOD) -->
 <section class="section" id="method">
-  <div class="wrap">
+  <div class="wrap img-split rev">
+    <div class="is-text">
     <span class="eyebrow">The Belief Hook Method</span>
     <h2 style="font-size:clamp(28px,4vw,42px);margin-top:12px;max-width:22ch">You get one shot. The prospect is already calling down the list.</h2>
     <p style="margin-top:18px">Someone with a toothache, a leaking AC unit, a legal problem or a question about Botox doesn't shop the way a person shops for shoes. That person has a problem and wants it solved by someone they trust. The prospect searches Google or asks ChatGPT, reads a few reviews, and starts calling. If you don't answer, the prospect calls the next company, and the next company gets a client who could have been worth years of revenue to you.</p>
@@ -460,6 +534,8 @@
       <li>Your website makes it easy to call, book or get a question answered, and someone responds right away.</li>
     </ul>
     <p style="margin-top:22px">The Belief Hook Method is the process I built to find out what your prospects are worried about, in their own words, from your reviews, your competitors' reviews, your calls and the questions people type into Google. Then I write your website, ads and emails so a prospect reads one line and thinks, "This company understands my problem."</p>
+    </div>
+    <figure class="ill"><img src="img/ill-belief-hook.jpg" alt="A monument of a giant hook rising from a pedestal labeled Beliefs, with a person entering a doorway marked The Belief Hook Method" width="1500" height="2000" loading="lazy"></figure>
   </div>
 </section>
 
